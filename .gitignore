@@ -1,0 +1,27 @@
+# Unity: carpetas generadas automaticamente (no se suben)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.unityproj
+
+# Otros
+*.apk
+*.aab
+*.unitypackage
+.DS_Store
+Thumbs.db
